@@ -1,0 +1,1729 @@
+
+<!DOCTYPE html>
+<html lang="en"
+
+data-bs-theme="light"
+data-layout="default">
+
+  
+<head>
+    <!-- Meta Tags -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Streamline your business with our advanced CRM template. Easily integrate and customize to manage sales, support, and customer interactions efficiently. Perfect for any business size">
+    <meta name="keywords"
+        content="Advanced CRM template, customer relationship management, business CRM, sales optimization, customer support software, CRM integration, customizable CRM, business tools, enterprise CRM solutions">
+    <meta name="author" content="Dreams Technologies">
+    <meta name="robots" content="index, follow">
+
+
+    <!-- Title -->
+    <title> CRMS - Advanced Bootstrap 5 Admin Template for Customer Management</title>
+
+    
+        
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="/crms/template/static/assets/img/favicon.png">
+
+    <!-- Apple Icon -->
+    <link rel="apple-touch-icon" href="/crms/template/static/assets/img/apple-icon.png">    
+
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="/crms/template/static/assets/css/bootstrap.min.css">
+    
+
+      
+
+    <!-- Tabler Icon CSS -->
+    <link rel="stylesheet" href="/crms/template/static/assets/plugins/tabler-icons/tabler-icons.min.css">
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Simplebar CSS -->
+    <link rel="stylesheet" href="/crms/template/static/assets/plugins/simplebar/simplebar.min.css">
+
+    
+
+    
+
+    
+    
+     
+
+    
+
+    
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+    <!-- Select2 CSS -->
+	<link rel="stylesheet" href="/crms/template/static/assets/plugins/select2/css/select2.min.css">
+
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="/crms/template/static/assets/css/style.css" id="app-style">
+    
+  
+</head>
+
+</html>
+
+
+  <body class="
+    ">
+    
+
+    <div class="main-wrapper">
+      
+        
+
+  <!-- Topbar Start -->
+  <header class="navbar-header">
+      <div class="page-container topbar-menu">
+          <div class="d-flex align-items-center gap-2">
+
+              <!-- Logo -->
+              <a href="index" class="logo">
+
+                  <!-- Logo Normal -->
+                  <span class="logo-light">
+                      <span class="logo-lg"><img src="/crms/template/static/assets/img/logo.svg" alt="logo"></span>
+                      <span class="logo-sm"><img src="/crms/template/static/assets/img/logo-small.svg" alt="small logo"></span>
+                  </span>
+
+                  <!-- Logo Dark -->
+                  <span class="logo-dark">
+                      <span class="logo-lg"><img src="/crms/template/static/assets/img/logo-white.svg" alt="dark logo"></span>
+                  </span>
+              </a>
+
+              <!-- Sidebar Mobile Button -->
+              <a id="mobile_btn" class="mobile-btn" href="#sidebar">
+                  <i class="ti ti-menu-deep fs-24"></i>
+              </a>
+
+              <button class="sidenav-toggle-btn btn border-0 p-0" id="toggle_btn2"> 
+                  <i class="ti ti-arrow-bar-to-right"></i>
+              </button> 
+    
+              <!-- Search -->
+              <div class="me-auto d-flex align-items-center header-search d-lg-flex d-none">
+                  <!-- Search -->
+                  <div class="input-icon position-relative me-2">
+                      <input type="text" class="form-control" placeholder="Search Keyword">
+                      <span class="input-icon-addon d-inline-flex p-0 header-search-icon"><i class="ti ti-command"></i></span>
+                  </div>
+                  <!-- /Search -->
+              </div>
+    
+          </div>
+
+          <div class="d-flex align-items-center">
+  
+              <!-- Search for Mobile -->
+              <div class="header-item d-flex d-lg-none me-2">
+                  <button class="topbar-link btn" data-bs-toggle="modal" data-bs-target="#searchModal" type="button">
+                      <i class="ti ti-search fs-16"></i>
+                  </button>
+              </div>
+
+
+              <!-- Minimize -->
+              <div class="header-item">
+                  <div class="dropdown me-2">
+                      <a href="javascript:void(0);" class="btn topbar-link btnFullscreen"><i class="ti ti-maximize"></i></a>
+                  </div> 
+              </div> 
+              <!-- Minimize --> 
+
+              <!-- Light/Dark Mode Button -->
+              <div class="header-item d-none d-sm-flex me-2">
+                  <button class="topbar-link btn topbar-link" id="light-dark-mode" type="button">
+                      <i class="ti ti-moon fs-16"></i>
+                  </button>
+              </div>
+
+              <!-- pages -->
+              <div class="header-item d-none d-sm-flex">
+                  <div class="dropdown me-2">
+                      <a href="javascript:void(0);" class="btn topbar-link topbar-teal-link" data-bs-toggle="dropdown">
+                          <i class="ti ti-layout-grid-add"></i>
+                      </a>
+                      <div class="dropdown-menu dropdown-menu-end dropdown-menu-md p-2">
+
+                          <!-- Item-->
+                          <a href="contacts" class="dropdown-item">
+                              <div class="d-flex align-items-center justify-content-between">
+                                  <div>
+                                      <span class="d-flex mb-1 fw-semibold text-dark">Contacts</span>
+                                      <span class="fs-13">View All the Contacts</span>
+                                  </div>
+                                  <i class="ti ti-chevron-right-pipe text-dark"></i>
+                              </div>
+                          </a>
+
+                          <!-- Item-->
+                          <a href="pipeline" class="dropdown-item">
+                              <div class="d-flex align-items-center justify-content-between">
+                                  <div>
+                                      <span class="d-flex mb-1 fw-semibold text-dark">Pipeline</span>
+                                      <span class="fs-13">View All the Pipeline</span>
+                                  </div>
+                                  <i class="ti ti-chevron-right-pipe text-dark"></i>
+                              </div>
+                          </a>
+
+                          <!-- Item-->
+                          <a href="activities" class="dropdown-item">
+                              <div class="d-flex align-items-center justify-content-between">
+                                  <div>
+                                      <span class="d-flex mb-1 fw-semibold text-dark">Activities</span>
+                                      <span class="fs-13">Activities</span>
+                                  </div>
+                                  <i class="ti ti-chevron-right-pipe text-dark"></i>
+                              </div>
+                          </a>
+
+                          <!-- Item-->
+                          <a href="analytics" class="dropdown-item">
+                              <div class="d-flex align-items-center justify-content-between">
+                                  <div>
+                                      <span class="d-flex mb-1 fw-semibold text-dark">Analytics</span>
+                                      <span class="fs-13">Analytics</span>
+                                  </div>
+                                  <i class="ti ti-chevron-right-pipe text-dark"></i>
+                              </div>
+                          </a>
+
+                      </div>
+                  </div>
+              </div>
+
+              <!-- faq -->
+              <div class="header-item d-none d-sm-flex">
+                  <div class="dropdown me-2">
+                      <a href="faq" class="btn topbar-link topbar-indigo-link"><i class="ti ti-help-hexagon"></i></a>
+                  </div> 
+              </div> 
+
+              <!-- report -->
+              <div class="header-item d-none d-sm-flex">
+                  <div class="dropdown me-2">
+                      <a href="lead-reports" class="btn topbar-link topbar-warning-link"><i class="ti ti-chart-pie"></i></a>
+                  </div> 
+              </div> 
+
+    <div class="header-line"></div>
+
+                <!-- message -->
+              <div class="header-item">
+                  <div class="dropdown me-2">
+                      <a href="chat" class="btn topbar-link">
+                          <i class="ti ti-message-circle-exclamation"></i>
+                          <span class="badge rounded-pill">14</span>
+                      </a>
+                  </div> 
+              </div>
+              
+    <!-- Notification Dropdown -->
+              <div class="header-item">
+      <div class="dropdown me-2">
+      
+        <button class="topbar-link btn topbar-link dropdown-toggle drop-arrow-none" data-bs-toggle="dropdown" data-bs-offset="0,24" type="button" aria-haspopup="false" aria-expanded="false">
+          <i class="ti ti-bell-check fs-16 animate-ring"></i>
+          <span class="badge rounded-pill">10</span>
+        </button>
+        
+        <div class="dropdown-menu p-0 dropdown-menu-end dropdown-menu-lg" style="min-height: 300px;">
+        
+          <div class="p-2 border-bottom">
+            <div class="row align-items-center">
+              <div class="col">
+                <h6 class="m-0 fs-16 fw-semibold"> Notifications</h6>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Notification Body -->
+          <div class="notification-body position-relative z-2 rounded-0" data-simplebar>
+            
+            <!-- Item-->
+            <div class="dropdown-item notification-item py-3 text-wrap border-bottom" id="notification-1">
+              <div class="d-flex">
+                <div class="me-2 position-relative flex-shrink-0">
+                  <img src="/crms/template/static/assets/img/users/user-01.jpg" class="avatar-md rounded-circle" alt="Img">
+                </div>
+                <div class="flex-grow-1">
+                  <p class="mb-0 fw-medium text-dark">John Doe</p>
+                  <p class="mb-1 text-wrap">
+                    left 6 comments on <span class="fw-medium text-dark">Isla Nublar SOC2 compliance report</span>
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="fs-12"><i class="ti ti-clock me-1"></i>4 min ago</span>
+                    <div class="notification-action d-flex align-items-center float-end gap-2">
+                      <a href="javascript:void(0);" class="notification-read rounded-circle bg-danger" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+                      <button class="btn rounded-circle p-0" data-dismissible="#notification-1">
+                        <i class="ti ti-x"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+        
+            <!-- Item-->
+            <div class="dropdown-item notification-item py-3 text-wrap border-bottom" id="notification-2">
+              <div class="d-flex">
+                <div class="me-2 position-relative flex-shrink-0">
+                  <img src="/crms/template/static/assets/img/users/user-12.jpg" class="avatar-md rounded-circle" alt="Img">
+                </div>
+                <div class="flex-grow-1">
+                  <p class="mb-0 fw-medium text-dark">Thomas William</p>
+                  <p class="mb-1 text-wrap">
+                                              “Oh, I finished de-bugging the phones, but the system's compiling for eighteen minutes, or twenty...”
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="fs-12"><i class="ti ti-clock me-1"></i>8 min ago</span>
+                    <div class="notification-action d-flex align-items-center float-end gap-2">
+                      <a href="javascript:void(0);" class="notification-read rounded-circle bg-danger" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+                      <button class="btn rounded-circle p-0" data-dismissible="#notification-2">
+                        <i class="ti ti-x"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Item-->
+            <div class="dropdown-item notification-item py-3 text-wrap border-bottom" id="notification-3">
+              <div class="d-flex">
+                <div class="me-2 position-relative flex-shrink-0">
+                  <img src="/crms/template/static/assets/img/profiles/avatar-12.jpg" class="avatar-md rounded-circle" alt="Img">
+                </div>
+                <div class="flex-grow-1">
+                  <p class="mb-0 fw-medium text-dark">Sarah Anderson</p>
+                  <p class="mb-1 text-wrap">
+                                              attached a file to <span class="fw-medium text-dark">Isla Nublar SOC2 compliance report</span>
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="fs-12"><i class="ti ti-clock me-1"></i>15 min ago</span>
+                    <div class="notification-action d-flex align-items-center float-end gap-2">
+                      <a href="javascript:void(0);" class="notification-read rounded-circle bg-danger" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+                      <button class="btn rounded-circle p-0" data-dismissible="#notification-3">
+                        <i class="ti ti-x"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Item-->
+            <div class="dropdown-item notification-item py-3 text-wrap" id="notification-4">
+              <div class="d-flex">
+                <div class="me-2 position-relative flex-shrink-0">
+                  <img src="/crms/template/static/assets/img/profiles/avatar-08.jpg" class="avatar-md rounded-circle" alt="Img">
+                </div>
+                <div class="flex-grow-1">
+                  <p class="mb-0 fw-medium text-dark">Ann McClure</p>
+                  <p class="mb-1 text-wrap">
+                                              mentioned you in <span class="fw-medium text-dark">Bug Fix Review - Task #432</span>
+                  </p>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <span class="fs-12"><i class="ti ti-clock me-1"></i>20 min ago</span>
+                    <div class="notification-action d-flex align-items-center float-end gap-2">
+                      <a href="javascript:void(0);" class="notification-read rounded-circle bg-danger" data-bs-toggle="tooltip" title="" data-bs-original-title="Make as Read" aria-label="Make as Read"></a>
+                      <button class="btn rounded-circle p-0" data-dismissible="#notification-4">
+                        <i class="ti ti-x"></i>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+              
+          </div>
+          
+          <!-- View All-->
+          <div class="p-2 rounded-bottom border-top text-center">
+            <a href="notifications" class="text-center text-decoration-underline fs-14 mb-0">
+              View All Notifications
+            </a>
+          </div>
+          
+        </div>
+      </div>
+    </div> 
+    
+    <!-- User Dropdown -->
+    <div class="dropdown profile-dropdown d-flex align-items-center justify-content-center">
+                  <a href="javascript:void(0);" class="topbar-link dropdown-toggle drop-arrow-none position-relative" data-bs-toggle="dropdown" data-bs-offset="0,22" aria-haspopup="false" aria-expanded="false">
+                      <img src="/crms/template/static/assets/img/users/user-40.jpg" width="38" class="rounded-1 d-flex" alt="user-image">
+                      <span class="online text-success"><i class="ti ti-circle-filled d-flex bg-white rounded-circle border border-1 border-white"></i></span>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-end dropdown-menu-md p-2">
+                  
+                      <div class="d-flex align-items-center bg-light rounded-3 p-2 mb-2">
+                          <img src="/crms/template/static/assets/img/users/user-40.jpg" class="rounded-circle" width="42" height="42" alt="Img">
+                          <div class="ms-2">
+                              <p class="fw-medium text-dark mb-0">Katherine Brooks</p>
+                              <span class="d-block fs-13">Installer</span>
+                          </div>
+                      </div>
+
+                      <!-- Item-->
+                      <a href="profile-settings" class="dropdown-item">
+                          <i class="ti ti-user-circle me-1 align-middle"></i>
+                          <span class="align-middle">Profile Settings</span>
+                      </a>
+
+                      <!-- item -->
+                      <div class="form-check form-switch form-check-reverse d-flex align-items-center justify-content-between dropdown-item mb-0">
+                          <label class="form-check-label" for="notify"><i class="ti ti-bell"></i>Notifications</label>
+                          <input class="form-check-input me-0" type="checkbox" role="switch" id="notify">
+                      </div>
+
+                      <!-- Item-->
+                      <a href="javascript:void(0);" class="dropdown-item">
+                          <i class="ti ti-help-circle me-1 align-middle"></i>
+                          <span class="align-middle">Help & Support</span>
+                      </a>
+
+                      <!-- Item-->
+                      <a href="profile-settings" class="dropdown-item">
+                          <i class="ti ti-settings me-1 align-middle"></i>
+                          <span class="align-middle">Settings</span>
+                      </a>            
+                      
+                      <!-- Item-->
+                      <div class="pt-2 mt-2 border-top">
+                          <a href="/crm/template/" class="dropdown-item text-danger">
+                              <i class="ti ti-logout me-1 fs-17 align-middle"></i>
+                              <span class="align-middle">Sign Out</span>
+                          </a>
+                      </div>
+                  </div>
+              </div>
+      
+          </div>
+      </div>
+  </header>
+  <!-- Topbar End -->
+
+
+      
+
+      
+         
+
+
+<!-- Sidenav Menu Start -->
+<div class="sidebar" id="sidebar">
+    
+    <!-- Start Logo -->
+    <div class="sidebar-logo">
+        <div>
+            <!-- Logo Normal -->
+            <a href="index" class="logo logo-normal">
+                <img src="/crms/template/static/assets/img/logo.svg" alt="Logo">
+            </a>
+
+            <!-- Logo Small -->
+            <a href="index" class="logo-small">
+                <img src="/crms/template/static/assets/img/logo-small.svg" alt="Logo">
+            </a>
+
+            <!-- Logo Dark -->
+            <a href="index" class="dark-logo">
+                <img src="/crms/template/static/assets/img/logo-white.svg" alt="Logo">
+            </a>
+        </div>
+        <button class="sidenav-toggle-btn btn border-0 p-0 active" id="toggle_btn"> 
+            <i class="ti ti-arrow-bar-to-left"></i>
+        </button>
+
+        <!-- Sidebar Menu Close -->
+        <button class="sidebar-close">
+            <i class="ti ti-x align-middle"></i>
+        </button>				               
+    </div>
+    <!-- End Logo -->
+
+    <!-- Sidenav Menu -->
+    <div class="sidebar-inner" data-simplebar>                
+        <div id="sidebar-menu" class="sidebar-menu">
+            <ul>
+                <li class="menu-title"><span>Main Menu</span></li>
+                <li>
+                    <ul>
+                        <li class="submenu">
+                            <a href="javascript:void(0);" class="">
+                                <i class="ti ti-dashboard"></i><span>Dashboard</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/index" class="">Deals Dashboard</a></li>
+                                <li><a href="/crms/template/leads-dashboard" class="">Leads Dashboard</a></li>
+                                <li><a href="/crms/template/project-dashboard" class="">Project Dashboard</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class="">
+                                <i class="ti ti-brand-airtable"></i><span>Application</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="chat" class="">Chat</a></li>
+                                <li class="submenu submenu-two">
+                                    <a href="javascript:void(0);" class="" >Call<span class="menu-arrow inside-submenu"></span></a>
+                                    <ul>
+                                        <li><a href="/crms/template/video-call" class="">Video Call</a></li>
+                                        <li><a href="/crms/template/audio-call" class="">Audio Call</a></li>
+                                        <li><a href="/crms/template/call-history"  class="">Call History</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="/crms/template/calendar" class="">Calendar</a></li>
+                                <li><a href="/crms/template/email" class="">Email</a></li>
+                                <li><a href="/crms/template/todo" class="">To Do</a></li>
+                                <li><a href="/crms/template/notes" class="">Notes</a></li>
+                                <li><a href="/crms/template/file-manager" class="">File Manager</a></li>
+                                <li><a href="/crms/template/social-feed" class="">Social Feed</a></li>
+                                <li><a href="/crms/template/kanban-view" class="">Kanban</a></li>
+                                <li><a href="/crms/template/invoice" class="">Invoices</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu">
+                            <a href="javascript:void(0);" class="">
+                                <i class="ti ti-user-star"></i><span>Super Admin</span>
+                                <span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/dashboard" class="">Dashboard</a></li>
+                                <li><a href="/crms/template/company" class="">Companies</a></li>
+                                <li><a href="/crms/template/subscription" class="">Subscriptions</a></li>
+                                <li><a href="/crms/template/packages" class="">Packages</a></li>
+                                <li><a href="/crms/template/domain" class="">Domain</a></li>
+                                <li><a href="/crms/template/purchase-transaction" class="">Purchase Transaction</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu">
+                            <a href="javascript:void(0);" class="">
+                                <i class="ti ti-layout-grid"></i><span>Layouts</span>
+                                <span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="layout-mini" class="">Mini</a></li>
+                                <li><a href="layout-hoverview" class="">Hover View</a></li>
+                                <li><a href="layout-hidden" class="">Hidden</a></li>
+                                <li><a href="layout-fullwidth" class="">Full Width</a></li>
+                                <li><a href="layout-rtl" class="">RTL</a></li>
+                                <li><a href="layout-dark" class="">Dark</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="menu-title"><span>CRM</span></li>
+                <li>
+                    <ul>
+                        <li class="">
+                            <a href="contacts"><i class="ti ti-user-up"></i><span>Contacts</span></a>
+                        </li>
+                        <li class="">
+                            <a href="companies"><i class="ti ti-building-community"></i><span>Companies</span></a>
+                        </li>
+                        <li class="">
+                            <a href="deals"><i class="ti ti-medal"></i><span>Deals</span></a>
+                        </li>
+                        <li class="">
+                            <a href="leads"><i class="ti ti-chart-arcs"></i><span>Leads</span></a>
+                        </li>
+                        <li class=""> 
+                            <a href="pipeline"><i class="ti ti-timeline-event-exclamation"></i><span>Pipeline</span></a>
+                        </li>
+                        <li class="">
+                            <a href="campaign"><i class="ti ti-brand-campaignmonitor"></i><span>Campaign</span></a>
+                        </li>
+                        <li class="">
+                            <a href="projects"><i class="ti ti-atom-2"></i><span>Projects</span></a>
+                        </li>
+                        <li class="">
+                            <a href="tasks"><i class="ti ti-list-check"></i><span>Tasks</span></a>
+                        </li>
+                        <li class="">
+                            <a href="proposals"><i class="ti ti-file-star"></i><span>Proposals</span></a>
+                        </li>
+                        <li class="">
+                            <a href="contracts"><i class="ti ti-file-check"></i><span>Contracts</span></a>
+                        </li>
+                        <li class="">
+                            <a href="estimations"><i class="ti ti-file-report"></i><span>Estimations</span></a>
+                        </li>
+                        <li class="">
+                            <a href="invoices"><i class="ti ti-file-invoice"></i><span>Invoices</span></a>
+                        </li>
+                        <li class="">
+                            <a href="payments"><i class="ti ti-report-money"></i><span>Payments</span></a>
+                        </li>
+                        <li class="">
+                            <a href="analytics"><i class="ti ti-chart-bar"></i><span>Analytics</span></a>
+                        </li>
+                        <li class="">
+                            <a href="activities"><i class="ti ti-bounce-right"></i><span>Activities</span></a>
+                        </li>
+                    </ul>
+                </li>
+                <li class="menu-title"><span>Reports</span></li>
+                <li>
+                    <ul>
+                        <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class="">
+                                <i class="ti ti-report-analytics"></i><span>Reports</span><span class="menu-arrow"></span>
+                            </a>
+                           <ul>
+                                <li><a href="/crms/template/lead-reports" class="">Lead Reports</a></li>
+                                <li><a href="/crms/template/deal-reports" class="">Deal Reports</a></li>
+                                <li><a href="/crms/template/contact-reports" class="">Contact Reports</a></li>
+                                <li><a href="/crms/template/company-reports" class="">Company Reports</a></li>
+                                <li><a href="/crms/template/project-reports" class="">Project Reports</a></li>
+                                <li><a href="/crms/template/task-reports" class="">Task Reports</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="menu-title"><span>CRM Settings</span></li>
+                <li>
+                   <ul>
+                        <li class=""><a href="/crms/template/sources"><i class="ti ti-artboard"></i><span>Sources</span></a></li>
+                        <li class=""><a href="/crms/template/lost-reason"><i class="ti ti-message-exclamation"></i><span>Lost Reason</span></a></li>
+                        <li class=""><a href="/crms/template/contact-stage"><i class="ti ti-steam"></i><span>Contact Stage</span></a></li>
+                        <li class=""><a href="/crms/template/industry"><i class="ti ti-building-factory"></i><span>Industry</span></a></li>
+                        <li class=""><a href="/crms/template/calls"><i class="ti ti-phone-check"></i><span>Calls</span></a></li>
+                    </ul>
+                </li>
+                <li class="menu-title"><span>User Management</span></li>
+                <li>							
+                    <ul>
+                        <li class=""><a href="/crms/template/manage-users" ><i class="ti ti-users"></i><span>Manage Users</span></a></li>
+                        <li class=""><a href="/crms/template/roles-permissions"><i class="ti ti-navigation-cog"></i><span>Roles & Permissions</span></a></li>
+                        <li class=""><a href="/crms/template/delete-request" ><i class="ti ti-flag-question"></i><span>Delete Request</span></a></li>
+                    </ul>
+                </li>
+                <li class="menu-title"><span>Membership</span></li>
+                <li>
+                    <ul>
+                        <li class="submenu">
+                             <a href="javascript:void(0);"
+                            class="">
+                                <i class="ti ti-brand-apple-podcast"></i><span>Membership</span><span class="menu-arrow"></span>
+                            </a>
+                           <ul>
+                                <li><a href="/crms/template/membership-plans" class="">Membership Plans</a></li>
+                                <li><a href="/crms/template/membership-addons" class="">Membership Addons</a></li>
+                                <li><a href="/crms/template/membership-transactions" class="">Transactions</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="menu-title"><span>Content</span></li>
+                <li>
+                    <ul>
+                        <li class=""><a href="/crms/template/pages"><i class="ti ti-page-break"></i><span>Pages</span></a></li>
+                        <li class="submenu">
+                             <a href="javascript:void(0);"
+                            class="">
+                                <i class="ti ti-brand-blogger"></i><span>Blog</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/blogs" class="">All Blogs</a></li>
+                                <li><a href="/crms/template/blog-categories" class="">Blog Categories</a></li>
+                                <li><a href="/crms/template/blog-comments" class="">Blog Comments</a></li>
+                                <li><a href="/crms/template/blog-tags" class="">Blog Tags</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu">
+                             <a href="javascript:void(0);"
+                            class="">
+                                <i class="ti ti-map-pin-pin"></i><span>Location</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/countries" class="">Countries</a></li>
+                                <li><a href="/crms/template/states" class="">States</a></li>
+                                <li><a href="/crms/template/cities" class="">Cities</a></li>
+                            </ul>
+                        </li>                                
+                        <li class=""><a href="/crms/template/testimonials"><i class="ti ti-quote"></i><span>Testimonials</span></a></li>
+                        <li class=""><a href="/crms/template/faq"><i class="ti ti-question-mark"></i><span>FAQ</span></a></li>
+                    </ul>
+                </li>
+                <li class="menu-title"><span>Support</span></li>
+                <li>
+                    <ul>
+                        <li class=""><a href="/crms/template/contact-messages" ><i class="ti ti-message-check"></i><span>Contact Messages</span></a></li>
+                        <li class=""><a href="/crms/template/tickets"><i class="ti ti-ticket"></i><span>Tickets</span></a></li>
+                    </ul>
+                </li>
+                <li class="menu-title"><span>Settings</span></li>
+                <li>
+                    <ul>
+                        <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class="">
+                                <i class="ti ti-settings-cog"></i><span>General Settings</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                               <li><a href="/crms/template/profile-settings" class="">Profile</a></li>
+                                <li><a href="/crms/template/security-settings" class="">Security</a></li>
+                                <li><a href="/crms/template/notifications-settings" class="">Notifications</a></li>
+                                <li><a href="/crms/template/connected-apps" class="">Connected Apps</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class="">
+                                <i class="ti ti-world-cog"></i><span>Website Settings</span><span class="menu-arrow"></span>
+                            </a>
+                           <ul>
+                                <li><a href="/crms/template/company-settings" class="">Company Settings</a></li>
+                                <li><a href="/crms/template/localization-settings" class="">Localization</a></li>
+                                <li><a href="/crms/template/prefixes-settings" class="">Prefixes</a></li>
+                                <li><a href="/crms/template/preference-settings" class="">Preference</a></li>
+                                <li><a href="/crms/template/appearance-settings" class="">Appearance</a></li>
+                                <li><a href="/crms/template/language-settings" class="">Language</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class="">
+                                <i class="ti ti-apps"></i><span>App Settings</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/invoice-settings" class="">Invoice Settings</a></li>
+                                <li><a href="/crms/template/printers-settings" class="">Printers</a></li>
+                                <li><a href="/crms/template/custom-fields-setting" class="">Custom Fields</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class="">
+                                <i class="ti ti-device-laptop"></i><span>System Settings</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/email-settings" class="">Email Settings</a></li>
+                                <li><a href="/crms/template/sms-gateways" class="">SMS Gateways</a></li>
+                                <li><a href="/crms/template/gdpr-cookies" class="">GDPR Cookies</a></li>
+                            </ul>
+                        </li>
+                         <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class="">
+                                <i class="ti ti-moneybag"></i><span>Financial Settings</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/payment-gateways" class="">Payment Gateways</a></li>
+                                <li><a href="/crms/template/bank-accounts" class="">Bank Accounts</a></li>
+                                <li><a href="/crms/template/tax-rates" class="">Tax Rates</a></li>
+                                <li><a href="/crms/template/currencies" class="">Currencies</a></li>
+                            </ul>
+                        </li>   
+                        <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class=" subdrop active ">
+                                <i class="ti ti-flag-cog"></i><span>Other Settings</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/sitemap" class="">Sitemap</a></li>
+                                <li><a href="/crms/template/clear-cache" class="">Clear Cache</a></li>
+                                <li><a href="/crms/template/storage" class=" active ">Storage</a></li>
+                                <li><a href="/crms/template/cronjob" class="">Cronjob</a></li>
+                                <li><a href="/crms/template/ban-ip-address" class=""> Ban IP Address</a></li>
+                                <li><a href="/crms/template/system-backup" class="">System Backup</a></li>
+                                <li><a href="/crms/template/database-backup" class="">Database Backup</a></li>
+                                <li><a href="/crms/template/system-update" class="">System Update</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="menu-title"><span>Pages</span></li>
+                <li>
+                    <ul>
+                        <li class="submenu">
+                            <a href="javascript:void(0);">
+                                <i class="ti ti-lock-square-rounded"></i><span>Authentication</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/">Login</a></li>
+                                <li><a href="/crms/template/register">Register</a></li>
+                                <li><a href="/crms/template/forgot-password">Forgot Password</a></li>
+                                <li><a href="/crms/template/reset-password">Reset Password</a></li>
+                                <li><a href="/crms/template/email-verification">Email Verification</a></li>
+                                <li><a href="/crms/template/two-step-verification">2 Step Verification</a></li>
+                                <li><a href="/crms/template/lock-screen">Lock Screen</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu">
+                            <a href="javascript:void(0);">
+                                <i class="ti ti-error-404"></i><span>Error Pages</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="error-404">404 Error</a></li>
+                                <li><a href="error-500">500 Error</a></li>
+                            </ul>
+                        </li>
+                        <li class=""><a href="/crms/template/blank-page"><i class="ti ti-file"></i><span>Blank Page</span></a></li>
+                        <li><a href="/crms/template/coming-soon" class=""><i class="ti ti-inner-shadow-top-right"></i><span>Coming Soon</span></a></li>
+                        <li><a href="/crms/template/under-maintenance" class=""><i class="ti ti-info-triangle"></i><span>Under Maintenance</span></a></li>
+                    </ul>
+                </li>
+                <li class="menu-title"><span>UI Interface</span></li>
+                <li>
+                    <ul>
+                        <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class=""
+                            ><i class="ti ti-hierarchy"></i><span>Base UI</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/ui-alerts" class="">Alerts</a></li>
+                                <li><a href="/crms/template/ui-accordion" class="">Accordion</a></li>
+                                <li><a href="/crms/template/ui-avatar" class="">Avatar</a></li>
+                                <li><a href="/crms/template/ui-buttons" class="">Buttons</a></li>
+                                <li><a href="/crms/template/ui-buttons-group" class="">Button Group</a></li>
+                                <li><a href="/crms/template/ui-breadcrumb" class="">Breadcrumb</a></li>
+                                <li><a href="/crms/template/ui-cards" class="">Card</a></li>
+                                <li><a href="/crms/template/ui-carousel" class="">Carousel</a></li>
+                                <li><a href="/crms/template/ui-collapse" class="">Collapse</a></li>
+                                <li><a href="/crms/template/ui-dropdowns" class="">Dropdowns</a></li>
+                                <li><a href="/crms/template/ui-grid" class="">Grid</a></li>
+                                <li><a href="/crms/template/ui-images" class="">Images</a></li>
+                                <li><a href="/crms/template/ui-lightbox" class="">Lightbox</a></li>
+                                <li><a href="/crms/template/ui-links" class="">Links</a></li>
+                                <li><a href="/crms/template/ui-list-group" class="">List Group</a></li>
+                                <li><a href="/crms/template/ui-modals" class="">Modals</a></li>
+                                <li><a href="/crms/template/ui-offcanvas" class="">Offcanvas</a></li>
+                                <li><a href="/crms/template/ui-pagination" class="">Pagination</a></li>
+                                <li><a href="/crms/template/ui-popovers" class="">Popovers</a></li>
+                                <li><a href="/crms/template/ui-progress" class="">Progress</a></li>
+                                <li><a href="/crms/template/ui-placeholders" class="">Placeholders</a></li>
+                                <li><a href="/crms/template/ui-rangeslider" class="">Range Slider</a></li>
+                                <li><a href="/crms/template/ui-spinner" class="">Spinner</a></li>
+                                <li><a href="/crms/template/ui-sweetalerts" class="">Sweet Alerts</a></li>
+                                <li><a href="/crms/template/ui-nav-tabs" class="">Tabs</a></li>
+                                <li><a href="/crms/template/ui-toasts" class="">Toasts</a></li>
+                                <li><a href="/crms/template/ui-tooltips" class="">Tooltips</a></li>
+                                <li><a href="/crms/template/ui-typography" class="">Typography</a></li>
+                                <li><a href="/crms/template/ui-utilities" class="">utilities</a></li>
+								<li><a href="/crms/template/ui-swiperjs" class="">Swiperjs</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class=""
+                                ><i class="ti ti-whirl"></i><span>Advanced UI</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/ui-ribbon" class="">Ribbon</a></li>
+                                <li><a href="/crms/template/ui-clipboard" class="">Clipboard</a></li>
+                                <li><a href="/crms/template/ui-dragula" class="">Drag & Drop</a></li>
+                                <li><a href="/crms/template/ui-text-editor" class="">Text Editor</a></li>
+                                <li><a href="/crms/template/ui-counter" class="">Counter</a></li>
+                                <li><a href="/crms/template/ui-scrollbar" class="">Scrollbar</a></li>
+                                <li><a href="/crms/template/ui-stickynote" class="">Sticky Note</a></li>
+                            </ul>
+                        </li>
+                        
+                        <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class=""
+                            >
+                                <i class="ti ti-forms"></i><span>Forms</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li class="submenu submenu-two">
+                                    <a href="javascript:void(0);"class=""
+                                    >Form Elements<span class="menu-arrow inside-submenu"></span></a>
+                                    <ul>
+                                        <li><a href="/crms/template/form-basic-inputs" class="">Basic Inputs</a></li>
+                                        <li>
+                                          <a href="/crms/template/form-checkbox-radios" class="">Checkbox & Radios</a>
+                                        </li>
+                                        <li><a href="/crms/template/form-input-groups" class="">Input Groups</a></li>
+                                        <li><a href="/crms/template/form-grid-gutters" class="">Grid & Gutters</a></li>
+                                        <li><a href="/crms/template/form-select" class="">Form Select</a></li>
+                                        <li><a href="/crms/template/form-mask" class="">Input Masks</a></li>
+                                        <li><a href="/crms/template/form-fileupload" class="">File Uploads</a></li>
+                                    </ul>
+                                </li>
+                                <li class="submenu submenu-two">
+                                    <a href="javascript:void(0);"class=""
+                                    >Layouts<span class="menu-arrow inside-submenu"></span></a>
+                                    <ul>
+                                        <li><a href="/crms/template/form-horizontal" class="">Horizontal Form</a></li>
+                                        <li><a href="/crms/template/form-vertical" class="">Vertical Form</a></li>
+                                        <li>
+                                          <a href="/crms/template/form-floating-labels" class="">Floating Labels</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li><a href="/crms/template/form-validation" class="">Form Validation</a></li>
+                                <li><a href="/crms/template/form-select" class="">Select</a></li>
+                                <li><a href="/crms/template/form-wizard" class="">Form Wizard</a></li>
+                                <li><a href="/crms/template/form-pickers" class="">Form Picker</a></li>
+                            </ul>
+                        </li>
+                        
+                        <li class="submenu">
+                            <a href="javascript:void(0);"class=""
+                            ><i class="ti ti-table"></i><span>Tables</span><span
+                                    class="menu-arrow"></span></a>
+                            <ul>
+                                <li><a href="/crms/template/tables-basic" class="">Basic Tables </a></li>
+                                <li><a href="/crms/template/data-tables" class="">Data Table </a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class=""
+                            ><i class="ti ti-chart-pie-3"></i>
+                                <span>Charts</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/chart-apex" class="">Apex Charts</a></li>
+                                <li><a href="/crms/template/chart-c3" class="">Chart C3</a></li>
+                                <li><a href="/crms/template/chart-js" class="">Chart Js</a></li>
+                                <li><a href="/crms/template/chart-morris" class="">Morris Charts</a></li>
+                                <li><a href="/crms/template/chart-flot" class="">Flot Charts</a></li>
+                                <li><a href="/crms/template/chart-peity" class="">Peity Charts</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu">
+                            <a href="javascript:void(0);"
+                            class=""
+                            ><i class="ti ti-icons"></i>
+                                <span>Icons</span><span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li><a href="/crms/template/icon-fontawesome" class="">Fontawesome Icons</a></li>
+                                <li><a href="/crms/template/icon-feather" class="">Feather Icons</a></li>
+                                <li><a href="/crms/template/icon-ionic" class="">Ionic Icons</a></li>
+                                <li><a href="/crms/template/icon-material" class="">Material Icons</a></li>
+                                <li><a href="/crms/template/icon-pe7" class="">Pe7 Icons</a></li>
+                                <li><a href="/crms/template/icon-simpleline" class="">Simpleline Icons</a></li>
+                                <li><a href="/crms/template/icon-themify" class="">Themify Icons</a></li>
+                                <li><a href="/crms/template/icon-weather" class="">Weather Icons</a></li>
+                                <li><a href="/crms/template/icon-typicon" class="">Typicon Icons</a></li>
+                                <li><a href="/crms/template/icon-flag" class="">Flag Icons</a></li>
+                                <li><a href="/crms/template/icon-tabler" class="">Tabler Icons</a></li>
+								<li><a href="/crms/template/icon-bootstrap" class="">Bootstrap Icons</a></li>
+								<li><a href="/crms/template/icon-remix" class="">Remix Icons</a></li>
+                            </ul>
+                        </li>
+                        <li class="submenu">
+                            <a href="javascript:void(0);" class=""><i class="ti ti-map"></i><span>Maps</span>
+                                <span class="menu-arrow"></span>
+                            </a>
+                            <ul>
+                                <li>
+                                    <a href="/crms/template/maps-vector" class="">Vector</a>
+                                </li>
+                                <li>
+                                    <a href="/crms/template/maps-leaflet" class="">Leaflet</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li class="menu-title"><span>Help</span></li>
+                <li>
+                    <ul>
+                        <li><a href="https://crms.dreamstechnologies.com/documentation/django.html" target="_blank"><i class="ti ti-file-stack"></i><span>Documentation</span></a></li>
+                        <li><a href="https://crms.dreamstechnologies.com/documentation/changelog.html" target="_blank"><i class="ti ti-arrow-capsule"></i><span>Changelog v2.3.1</span></a></li>
+                        <li class="submenu">
+                            <a href="javascript:void(0);"><i class="ti ti-menu-deep"></i><span>Multi Level</span><span class="menu-arrow"></span></a>
+                            <ul>
+                                <li><a href="javascript:void(0);">Level 1.1</a></li>
+                                <li class="submenu submenu-two"><a href="javascript:void(0);">Level 1.2<span class="menu-arrow inside-submenu"></span></a>
+                                    <ul>
+                                        <li><a href="javascript:void(0);">Level 2.1</a></li>
+                                        <li class="submenu submenu-two submenu-three"><a href="javascript:void(0);">Level 2.2<span class="menu-arrow inside-submenu inside-submenu-two"></span></a>
+                                            <ul>
+                                                <li><a href="javascript:void(0);">Level 3.1</a></li>
+                                                <li><a href="javascript:void(0);">Level 3.2</a></li>
+                                            </ul>
+                                        </li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+<!-- Sidenav Menu End -->
+
+
+      
+      <div class="page-wrapper">
+
+        
+  <!-- Start Content -->
+  <div class="content">
+    <!-- Page Header -->
+    <div class="d-flex align-items-center justify-content-between gap-2 mb-4 flex-wrap">
+      <div>
+        <h4 class="mb-1">Settings</h4>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb mb-0 p-0">
+            <li class="breadcrumb-item">
+              <a href="index">Home</a>
+            </li>
+            <li class="breadcrumb-item active" aria-current="page">Settings</li>
+          </ol>
+        </nav>
+      </div>
+      <div class="gap-2 d-flex align-items-center flex-wrap">
+        <a href="javascript:void(0);" class="btn btn-icon btn-outline-light shadow" data-bs-toggle="tooltip" data-bs-placement="top" aria-label="Refresh" data-bs-original-title="Refresh"><i class="ti ti-refresh"></i></a>
+        <a href="javascript:void(0);" class="btn btn-icon btn-outline-light shadow" data-bs-toggle="tooltip" data-bs-placement="top" aria-label="Collapse" data-bs-original-title="Collapse" id="collapse-header"><i class="ti ti-transition-top"></i></a>
+      </div>
+    </div>
+    <!-- End Page Header -->
+
+    
+      
+
+<div class="card border-0">
+  <div class="card-body pb-0 pt-0 px-2">
+    <ul class="nav nav-tabs nav-bordered nav-bordered-primary">
+      <li class="nav-item me-3">
+        <a href="profile-settings" class="nav-link p-2 "><i class="ti ti-settings-cog me-2"></i>General Settings</a>
+      </li>
+      <li class="nav-item me-3">
+        <a href="company-settings" class="nav-link p-2 "><i class="ti ti-world-cog me-2"></i>Website Settings</a>
+      </li>
+      <li class="nav-item me-3">
+        <a href="invoice-settings" class="nav-link p-2 "><i class="ti ti-apps me-2"></i>App Settings</a>
+      </li>
+      <li class="nav-item me-3">
+        <a href="email-settings" class="nav-link p-2"><i class="ti ti-device-laptop me-2"></i>System Settings</a>
+      </li>
+      <li class="nav-item me-3">
+        <a href="payment-gateways" class="nav-link p-2"><i class="ti ti-moneybag me-2"></i>Financial Settings</a>
+      </li>
+      <li class="nav-item">
+        <a href="sitemap" class="nav-link p-2"><i class="ti ti-flag-cog me-2"></i>Other Settings</a>
+      </li>
+    </ul>
+  </div> <!-- end card body -->
+</div> <!-- end card -->
+
+    
+
+    <!-- start row -->
+    <div class="row row-gap-3">
+      
+        <div class="col-xl-3 col-lg-12 theiaStickySidebar">
+  <!-- Settings Sidebar -->
+  <div class="card mb-0">
+    <div class="card-body">
+      <div class="settings-sidebar">
+        <h4 class="fs-17 mb-3">Other Settings</h4>
+        <div class="list-group list-group-flush settings-sidebar">
+          <a href="sitemap" class="d-block p-2 fw-medium ">Sitemap</a>
+          <a href="clear-cache" class="d-block p-2 fw-medium ">Clear Cache</a>
+          <a href="storage" class="d-block p-2 fw-medium active">Storage</a>
+          <a href="cronjob" class="d-block p-2 fw-medium ">Cronjob</a>
+          <a href="ban-ip-address" class="d-block p-2 fw-medium ">Ban IP Address</a>
+          <a href="system-backup" class="d-block p-2 fw-medium ">System Backup</a>
+          <a href="database-backup" class="d-block p-2 fw-medium ">Database Backup</a>
+          <a href="system-update" class="d-block p-2 fw-medium ">System Update</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- /Settings Sidebar -->
+</div>
+
+      
+
+      <div class="col-xl-9 col-lg-12">
+        <!-- Settings Info -->
+        <div class="card mb-0">
+          <div class="card-body">
+            <div class="border-bottom mb-3 pb-3 d-flex align-items-center justify-content-between flex-wrap gap-2">
+              <h4 class="fs-17 mb-0">Storage</h4>
+            </div>
+
+            <!-- start row -->
+            <div class="row row-gap-3">
+              <!-- Storage -->
+              <div class="col-xxl-6 col-sm-6">
+                <div class="border rounded p-3 d-flex align-items-center justify-content-between shadow">
+                  <div class="d-flex align-items-center">
+                    <span class="avatar avatar-lg bg-light-100 border flex-shrink-0 me-2"><img src="/crms/template/static/assets/img/icons/storage-icon-01.svg" class="w-auto h-auto" alt="Img" /></span>
+                    <h6 class="fw-medium fs-14 mb-0">Local Storage</h6>
+                  </div>
+                  <div class="d-flex align-items-center">
+                    <div class="form-check form-switch p-0">
+                      <label class="form-check-label d-flex align-items-center gap-2 w-100"><input class="form-check-input switchCheckDefault ms-auto" type="checkbox" role="switch" checked /></label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- /Storage -->
+
+              <!-- Storage -->
+              <div class="col-xxl-6 col-sm-6">
+                <div class="border rounded p-3 d-flex align-items-center justify-content-between shadow">
+                  <div class="d-flex align-items-center">
+                    <span class="avatar avatar-lg bg-light-100 border flex-shrink-0 me-2"><img src="/crms/template/static/assets/img/icons/storage-icon-02.svg" class="w-auto h-auto" alt="Img" /></span>
+                    <h6 class="fw-medium fs-14 mb-0">AWS</h6>
+                  </div>
+                  <div class="d-flex align-items-center">
+                    <a href="javascript:void(0);" class="me-2 d-flex align-items-center" data-bs-toggle="modal" data-bs-target="#add_aws"><i class="ti ti-settings fs-24"></i></a>
+                    <div class="form-check form-switch p-0">
+                      <label class="form-check-label d-flex align-items-center gap-2 w-100"><input class="form-check-input switchCheckDefault ms-auto" type="checkbox" role="switch" checked /></label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- /Storage -->
+            </div>
+            <!-- end row -->
+          </div>
+        </div>
+        <!-- /Settings Info -->
+      </div>
+    </div>
+    <!-- end row -->
+  </div>
+  <!-- End Content -->
+
+  <!-- Add AWS -->
+  <div class="modal fade" id="add_aws" role="dialog">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">AWS</h5>
+          <button type="button" class="btn-close custom-btn-close border p-1 me-0 d-flex align-items-center justify-content-center rounded-circle" data-bs-dismiss="modal" aria-label="Close"><i class="ti ti-x"></i></button>
+        </div>
+        <form action="storage">
+          <div class="modal-body">
+            <div class="mb-3">
+              <label class="form-label">AWS Access Key <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" />
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Secret Key <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" />
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Bucket Name <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" />
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Region <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" />
+            </div>
+            <div class="mb-0">
+              <label class="form-label">Base URL <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" />
+            </div>
+          </div>
+          <div class="modal-footer">
+            <div class="d-flex align-items-center justify-content-end m-0">
+              <a href="#" class="btn btn-sm btn-light me-2" data-bs-dismiss="modal">Cancel</a>
+              <button type="submit" class="btn btn-sm btn-primary" data-bs-dismiss="modal">Submit</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+  <!-- /Add AWS -->
+ 
+        
+          <!-- Start Footer -->
+<footer class="footer d-block d-md-flex justify-content-between text-md-start text-center">
+  <p class="mb-md-0 mb-1">
+    Copyright &copy;<script type="ddcfee36c1b296fafc540c46-text/javascript">
+                      document.write(new Date().getFullYear())
+                    </script> <a href="javascript:void(0);" class="link-primary text-decoration-underline">CRMS</a>
+  </p>
+  <div class="d-flex align-items-center gap-2 footer-links justify-content-center justify-content-md-end">
+    <a href="javascript:void(0);">About</a>
+    <a href="javascript:void(0);">Terms</a>
+    <a href="javascript:void(0);">Contact Us</a>
+  </div>
+</footer>
+<!-- End Footer -->
+
+         
+      </div> 
+    </div>
+
+    
+          
+    <!-- jQuery -->
+    <script src="/crms/template/static/assets/js/jquery-3.7.1.min.js" type="ddcfee36c1b296fafc540c46-text/javascript"></script> 
+
+    <!-- Bootstrap Core JS -->
+    <script src="/crms/template/static/assets/js/bootstrap.bundle.min.js" type="ddcfee36c1b296fafc540c46-text/javascript"></script>    
+
+	<!-- Simplebar JS -->
+	<script src="/crms/template/static/assets/plugins/simplebar/simplebar.min.js" type="ddcfee36c1b296fafc540c46-text/javascript"></script>
+
+    <!-- Datatable JS - Load for all pages that need it -->
+    <script src="/crms/template/static/assets/plugins/datatables/js/jquery.dataTables.min.js" type="ddcfee36c1b296fafc540c46-text/javascript"></script>
+    <script src="/crms/template/static/assets/plugins/datatables/js/dataTables.bootstrap5.min.js" type="ddcfee36c1b296fafc540c46-text/javascript"></script> 
+
+    
+
+    
+
+
+
+    
+
+   
+
+    
+
+    
+
+    
+
+
+	<!-- Sticky Sidebar JS -->
+	<script src="/crms/template/static/assets/plugins/theia-sticky-sidebar/ResizeSensor.js" type="ddcfee36c1b296fafc540c46-text/javascript"></script>
+	<script src="/crms/template/static/assets/plugins/theia-sticky-sidebar/theia-sticky-sidebar.js" type="ddcfee36c1b296fafc540c46-text/javascript"></script>
+
+
+    
+
+         
+
+    
+
+
+
+    
+
+  
+	
+    
+
+    
+
+    
+
+    
+
+
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+    <!-- Select2 JS -->     
+	<script src="/crms/template/static/assets/plugins/select2/js/select2.min.js" type="ddcfee36c1b296fafc540c46-text/javascript"></script>
+ 
+   
+
+   
+
+    
+
+    
+
+    
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+
+    <!-- Main JS -->
+    <script src="/crms/template/static/assets/js/script.js" type="ddcfee36c1b296fafc540c46-text/javascript"></script>
+    
+
+    
+      
+        
+
+
+  <div class="sidebar-contact">
+    <div class="toggle-theme" data-bs-toggle="offcanvas" data-bs-target="#theme-settings-offcanvas">
+      <i class="ti ti-settings"></i>
+    </div>
+  </div>
+  <div class="sidebar-themesettings offcanvas offcanvas-end" tabindex="-1" id="theme-settings-offcanvas">
+    <div class="d-flex align-items-center gap-2 px-3 py-3 offcanvas-header border-bottom bg-primary">
+      <h5 class="flex-grow-1 mb-0">Theme Customizer</h5>
+
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+
+    <div class="offcanvas-body h-100" data-simplebar>
+      <div class="accordion accordion-bordered">
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button fw-semibold fs-16" type="button" data-bs-toggle="collapse" data-bs-target="#modesetting" aria-expanded="true">Color Mode</button></h2>
+          <div id="modesetting" class="accordion-collapse collapse show">
+            <div class="accordion-body">
+              <div class="row g-3">
+                <div class="col-6">
+                  <div class="form-check card-radio">
+                    <input class="form-check-input" type="radio" name="data-bs-theme" id="layout-color-light" value="light" />
+                    <label class="form-check-label p-2 w-100 d-flex justify-content-center align-items-center" for="layout-color-light"><i class="ti ti-sun me-1"></i>Light</label>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="form-check card-radio">
+                    <input class="form-check-input" type="radio" name="data-bs-theme" id="layout-color-dark" value="dark" />
+                    <label class="form-check-label p-2 w-100 d-flex justify-content-center align-items-center" for="layout-color-dark"><i class="ti ti-moon me-1"></i>Dark</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button fw-semibold fs-16" type="button" data-bs-toggle="collapse" data-bs-target="#layoutsetting" aria-expanded="true" aria-controls="collapsecustomicon1One">Select Layouts</button></h2>
+          <div id="layoutsetting" class="accordion-collapse collapse show">
+            <div class="accordion-body">
+              <div class="theme-content">
+                <div class="row g-3">
+                  <div class="col-4">
+                    <div class="theme-layout">
+                      <input type="radio" name="data-layout" id="defaultLayout" value="default" checked />
+                      <label for="defaultLayout">
+                        <span class="d-block mb-2 layout-img">
+                          <span class="theme-check rounded-circle"><i class="ti ti-check"></i></span>
+                          <img src="/crms/template/static/assets/img/theme/default.svg" alt="img" />
+                        </span>
+                        <span class="layout-type">Default</span>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="theme-layout">
+                      <input type="radio" name="data-layout" id="miniLayout" value="mini" />
+                      <label for="miniLayout">
+                        <span class="d-block mb-2 layout-img">
+                          <span class="theme-check rounded-circle"><i class="ti ti-check"></i></span>
+                          <img src="/crms/template/static/assets/img/theme/mini.svg" alt="img" />
+                        </span>
+                        <span class="layout-type">Mini</span>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="theme-layout">
+                      <input type="radio" name="data-layout" id="hoverviewLayout" value="hoverview" />
+                      <label for="hoverviewLayout">
+                        <span class="d-block mb-2 layout-img">
+                          <span class="theme-check rounded-circle"><i class="ti ti-check"></i></span>
+                          <img src="/crms/template/static/assets/img/theme/mini.svg" alt="img" />
+                        </span>
+                        <span class="layout-type">Hover View</span>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="theme-layout">
+                      <input type="radio" name="data-layout" id="hiddenLayout" value="hidden" />
+                      <label for="hiddenLayout">
+                        <span class="d-block mb-2 layout-img">
+                          <span class="theme-check rounded-circle"><i class="ti ti-check"></i></span>
+                          <img src="/crms/template/static/assets/img/theme/full-width.svg" alt="img" />
+                        </span>
+                        <span class="layout-type">Hidden</span>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="theme-layout">
+                      <input type="radio" name="data-layout" id="full-widthLayout" value="full-width" />
+                      <label for="full-widthLayout">
+                        <span class="d-block mb-2 layout-img">
+                          <span class="theme-check rounded-circle"><i class="ti ti-check"></i></span>
+                          <img src="/crms/template/static/assets/img/theme/full-width.svg" alt="img" />
+                        </span>
+                        <span class="layout-type">Full Width</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button fw-semibold fs-16" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarcolorsetting" aria-expanded="true">Sidebar Color</button></h2>
+          <div id="sidebarcolorsetting" class="accordion-collapse collapse show">
+            <div class="accordion-body">
+              <div class="theme-content">
+                <h6 class="fs-14 fw-medium mb-2">Solid Colors</h6>
+                <div class="d-flex align-items-center flex-wrap mb-1">
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="lightSidebar" value="light" checked />
+                    <label for="lightSidebar" class="d-block rounded mb-2"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="sidebar2Sidebar" value="sidebar2" />
+                    <label for="sidebar2Sidebar" class="d-block rounded bg-light mb-2"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="sidebar3Sidebar" value="sidebar3" />
+                    <label for="sidebar3Sidebar" class="d-block rounded bg-dark mb-2"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="sidebar4Sidebar" value="sidebar4" />
+                    <label for="sidebar4Sidebar" class="d-block rounded bg-primary mb-2"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="sidebar5Sidebar" value="sidebar5" />
+                    <label for="sidebar5Sidebar" class="d-block rounded bg-secondary mb-2"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="sidebar6Sidebar" value="sidebar6" />
+                    <label for="sidebar6Sidebar" class="d-block rounded bg-info mb-2"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="sidebar7Sidebar" value="sidebar7" />
+                    <label for="sidebar7Sidebar" class="d-block rounded bg-indigo mb-2"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                </div>
+                <h6 class="fs-14 fw-medium mb-2">Gradient Colors</h6>
+                <div class="d-flex align-items-center flex-wrap">
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="gradientsidebar1Sidebar" value="gradientsidebar1" />
+                    <label for="gradientsidebar1Sidebar" class="d-block rounded bg-indigo-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="gradientsidebar2Sidebar" value="gradientsidebar2" />
+                    <label for="gradientsidebar2Sidebar" class="d-block rounded bg-primary-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="gradientsidebar3Sidebar" value="gradientsidebar3" />
+                    <label for="gradientsidebar3Sidebar" class="d-block rounded bg-secondary-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="gradientsidebar4Sidebar" value="gradientsidebar4" />
+                    <label for="gradientsidebar4Sidebar" class="d-block rounded bg-dark-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="gradientsidebar5Sidebar" value="gradientsidebar5" />
+                    <label for="gradientsidebar5Sidebar" class="d-block rounded bg-purple-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect m-1 me-2">
+                    <input type="radio" name="data-sidebar" id="gradientsidebar6Sidebar" value="gradientsidebar6" />
+                    <label for="gradientsidebar6Sidebar" class="d-block rounded bg-orange-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect m-1">
+                    <input type="radio" name="data-sidebar" id="gradientsidebar7Sidebar" value="gradientsidebar7" />
+                    <label for="gradientsidebar7Sidebar" class="d-block rounded bg-info-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button fw-semibold fs-16" type="button" data-bs-toggle="collapse" data-bs-target="#colorsetting" aria-expanded="true">Top Bar Color</button></h2>
+          <div id="colorsetting" class="accordion-collapse collapse show">
+            <div class="accordion-body pb-1">
+              <div class="theme-content">
+                <h6 class="fs-14 fw-medium mb-2">Solid Colors</h6>
+                <div class="d-flex align-items-center flex-wrap topbar-background mb-1">
+                  <div class="theme-colorselect mb-3 me-3">
+                    <input type="radio" name="data-topbar" id="whiteTopbar" value="white" checked />
+                    <label for="whiteTopbar" class="white-topbar"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect mb-3 me-3">
+                    <input type="radio" name="data-topbar" id="topbar1Topbar" value="topbar1" />
+                    <label for="topbar1Topbar" class="bg-light"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect mb-3 me-3">
+                    <input type="radio" name="data-topbar" id="topbar2Topbar" value="topbar2" />
+                    <label for="topbar2Topbar" class="bg-dark"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect mb-3 me-3">
+                    <input type="radio" name="data-topbar" id="topbar3Topbar" value="topbar3" />
+                    <label for="topbar3Topbar" class="bg-primary"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect mb-3 me-3">
+                    <input type="radio" name="data-topbar" id="topbar4Topbar" value="topbar4" />
+                    <label for="topbar4Topbar" class="bg-secondary"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect mb-3 me-3">
+                    <input type="radio" name="data-topbar" id="topbar5Topbar" value="topbar5" />
+                    <label for="topbar5Topbar" class="bg-info"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect mb-3">
+                    <input type="radio" name="data-topbar" id="topbar6Topbar" value="topbar6" />
+                    <label for="topbar6Topbar" class="bg-indigo"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                </div>
+                <h6 class="fs-14 fw-medium mb-2">Gradient Colors</h6>
+                <div class="d-flex align-items-center flex-wrap topbar-background">
+                  <div class="theme-colorselect mb-3 me-3">
+                    <input type="radio" name="data-topbar" id="gradienttopbar1Topbar" value="gradienttopbar1" />
+                    <label for="gradienttopbar1Topbar" class="bg-indigo-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect mb-3 me-3">
+                    <input type="radio" name="data-topbar" id="gradienttopbar2Topbar" value="gradienttopbar2" />
+                    <label for="gradienttopbar2Topbar" class="bg-primary-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect mb-3 me-3">
+                    <input type="radio" name="data-topbar" id="gradienttopbar3Topbar" value="gradienttopbar3" />
+                    <label for="gradienttopbar3Topbar" class="bg-secondary-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect mb-3 me-3">
+                    <input type="radio" name="data-topbar" id="gradienttopbar4Topbar" value="gradienttopbar4" />
+                    <label for="gradienttopbar4Topbar" class="bg-dark-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect mb-3 me-3">
+                    <input type="radio" name="data-topbar" id="gradienttopbar5Topbar" value="gradienttopbar5" />
+                    <label for="gradienttopbar5Topbar" class="bg-purple-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect mb-3 me-3">
+                    <input type="radio" name="data-topbar" id="gradienttopbar6Topbar" value="gradienttopbar6" />
+                    <label for="gradienttopbar6Topbar" class="bg-orange-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                  <div class="theme-colorselect mb-3 me-0">
+                    <input type="radio" name="data-topbar" id="gradienttopbar7Topbar" value="gradienttopbar7" />
+                    <label for="gradienttopbar7Topbar" class="bg-info-gradient"><span class="theme-check rounded-circle"><i class="ti ti-check"></i></span></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <h2 class="accordion-header"><button class="accordion-button fw-semibold fs-16" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarcolor" aria-expanded="true">Theme Colors</button></h2>
+          <div id="sidebarcolor" class="accordion-collapse collapse show">
+            <div class="accordion-body pb-2">
+              <div class="theme-content">
+                <div class="d-flex align-items-center flex-wrap">
+                  <div class="theme-colorsset me-2 mb-2">
+                    <input type="radio" name="data-color" id="primaryColor" value="primary" checked />
+                    <label for="primaryColor" class="primary-clr"></label>
+                  </div>
+                  <div class="theme-colorsset me-2 mb-2">
+                    <input type="radio" name="data-color" id="secondaryColor" value="secondary" />
+                    <label for="secondaryColor" class="secondary-clr"></label>
+                  </div>
+                  <div class="theme-colorsset me-2 mb-2">
+                    <input type="radio" name="data-color" id="orangeColor" value="orange" />
+                    <label for="orangeColor" class="orange-clr"></label>
+                  </div>
+                  <div class="theme-colorsset me-2 mb-2">
+                    <input type="radio" name="data-color" id="tealColor" value="teal" />
+                    <label for="tealColor" class="teal-clr"></label>
+                  </div>
+                  <div class="theme-colorsset me-2 mb-2">
+                    <input type="radio" name="data-color" id="purpleColor" value="purple" />
+                    <label for="purpleColor" class="purple-clr"></label>
+                  </div>
+                  <div class="theme-colorsset me-2 mb-2">
+                    <input type="radio" name="data-color" id="indigoColor" value="indigo" />
+                    <label for="indigoColor" class="indigo-clr"></label>
+                  </div>
+                  <div class="theme-colorsset mb-2">
+                    <input type="radio" name="data-color" id="infoColor" value="info" />
+                    <label for="infoColor" class="info-clr"></label>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex align-items-center gap-2 px-3 py-2 offcanvas-header border-top">
+      <button type="button" class="btn w-50 btn-light" id="reset-layout"><i class="ti ti-restore me-1"></i>Reset</button>
+      <a href="https://themeforest.net/item/crms-bootstrap-admin-template/27850087?s_rank=1" target="_blank" class="btn w-50 btn-primary">Buy Product</a>
+    </div>
+  </div>
+
+
+<!-- Themescript JS -->
+
+  <script src="/crms/template/static/assets/js/theme-script.js" type="ddcfee36c1b296fafc540c46-text/javascript"></script>
+  
+      
+    
+  <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings="ddcfee36c1b296fafc540c46-|49" defer></script></body>
+</html>
